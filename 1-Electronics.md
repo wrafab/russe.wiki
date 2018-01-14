@@ -1,1 +1,20 @@
-asdlkf
+Circuit 1:
+Circuit 2:
+Circuit 3:
+Circuit 4:
+Circuit 5:
+Circuit 6:
+Circuit 7:
+Circuit 8:
+Circuit 9:
+Circuit 10:
+Circuit 11:
+Circuit 12:
+Circuit 13:
+Circuit 14:
+Circuit 15:
+Circuit 16:
+Circuit 17:
+Circuit 18:
+Circuit 19:
+Circuit 20:
