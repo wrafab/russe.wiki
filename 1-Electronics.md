@@ -1,4 +1,4 @@
-Circuit 1:
+Circuit 1:![](C1JPG.JPG)
 Circuit 2:
 Circuit 3:
 Circuit 4:
