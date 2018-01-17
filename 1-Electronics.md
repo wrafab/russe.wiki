@@ -1,4 +1,4 @@
-Circuit 1:![C1JPG.JPG]
+Circuit 1:![](https://github.com/wrafab/russe/blob/gh-pages/C1.jpg)
 Circuit 2:
 Circuit 3:
 Circuit 4:
