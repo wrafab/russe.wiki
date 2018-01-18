@@ -1,6 +1,6 @@
-Circuit 1:![](https://github.com/wrafab/russe/blob/gh-pages/C.jpg)
-Circuit 2:
-Circuit 3:
+* Circuit 1:![](https://github.com/wrafab/russe/blob/gh-pages/C.jpg)
+* Circuit 2:
+* Circuit 3:
 Circuit 4:
 Circuit 5:
 Circuit 6:
