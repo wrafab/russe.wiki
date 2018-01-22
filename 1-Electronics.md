@@ -19,7 +19,10 @@ Circuit 4:
 Circuit 5:
 
 ![](https://github.com/wrafab/russe/blob/gh-pages/C5.jpg)
+
 Circuit 6:
+
+![](https://github.com/wrafab/russe/blob/gh-pages/C6.jpg)
 Circuit 7:
 Circuit 8:
 Circuit 9:
