@@ -11,6 +11,8 @@ Circuit 3:
 ![](https://github.com/wrafab/russe/blob/gh-pages/C3.jpg)
 
 Circuit 4:
+
+![](https://github.com/wrafab/russe/blob/gh-pages/c4.jpg)
 Circuit 5:
 Circuit 6:
 Circuit 7:
