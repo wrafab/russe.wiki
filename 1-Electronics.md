@@ -27,7 +27,10 @@ Circuit 6:
 Circuit 7:
 
 ![](https://github.com/wrafab/russe/blob/gh-pages/C7_opt.jpg)
+
 Circuit 8:
+
+![](https://github.com/wrafab/russe/blob/gh-pages/C8.jpg)
 Circuit 9:
 Circuit 10:
 Circuit 11:
