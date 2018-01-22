@@ -1,12 +1,12 @@
-* Circuit 1:
+Circuit 1:
 
 ![](https://github.com/wrafab/russe/blob/gh-pages/C.jpg)
 
-* Circuit 2: 
+Circuit 2: 
 
 ![](https://github.com/wrafab/russe/blob/gh-pages/C2.jpg)
 
-* Circuit 3:
+Circuit 3:
 
 ![](https://github.com/wrafab/russe/blob/gh-pages/C3.jpg)
 
