@@ -31,13 +31,34 @@ Circuit 7:
 Circuit 8:
 
 ![](https://github.com/wrafab/russe/blob/gh-pages/C8.jpg)
+
 Circuit 9:
+
+![](https://github.com/wrafab/russe/blob/gh-pages/C9.jpg)
+
 Circuit 10:
+
+![](https://github.com/wrafab/russe/blob/gh-pages/C10.jpg)
+
 Circuit 11:
+
+![](https://github.com/wrafab/russe/blob/gh-pages/C11.jpg)
+
 Circuit 12:
+
+![](https://github.com/wrafab/russe/blob/gh-pages/C12.jpg)
+
 Circuit 13:
+
+![](https://github.com/wrafab/russe/blob/gh-pages/C13.jpg)
+
 Circuit 14:
+
+![](https://github.com/wrafab/russe/blob/gh-pages/C14.jpg)
+
 Circuit 15:
+
+![](https://github.com/wrafab/russe/blob/gh-pages/C15.jpg)
 Circuit 16:
 Circuit 17:
 Circuit 18:
