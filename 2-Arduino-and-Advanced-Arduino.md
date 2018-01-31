@@ -32,11 +32,20 @@ Advanced Arduino
 
 ![](https://github.com/wrafab/russe/blob/gh-pages/3.jpg)
 
-   PROJECT 1
+   PROJECT 2
+
      Step 1
+![](https://github.com/wrafab/russe/blob/gh-pages/2a.JPG)
+
      Step 2
-     Step 1
-     Step 2
+
+![](https://github.com/wrafab/russe/blob/gh-pages/2b.JPG)
+
+     Step 3
+
+![](https://github.com/wrafab/russe/blob/gh-pages/2c.JPG)
+
+
    PROJECT 1
      Step 1
      Step 2
