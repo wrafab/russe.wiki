@@ -19,13 +19,16 @@ Advanced Arduino
 
      Step 1
 
-![](https://github.com/wrafab/russe/blob/gh-pages/1.jpg)
+![](https://github.com/wrafab/russe/blob/gh-pages/R1.JPG)
 
      Step 2
 
 ![](https://github.com/wrafab/russe/blob/gh-pages/2.JPG)
 
-     Step 3
+    Step 3
+![](https://github.com/wrafab/russe/blob/gh-pages/1.jpg)
+
+     Step 4
 
 ![](https://github.com/wrafab/russe/blob/gh-pages/3.jpg)
 
