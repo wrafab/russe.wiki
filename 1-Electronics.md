@@ -1,5 +1,3 @@
-LIBBY SUCKS
-
 Circuit 1:
 
 ![](https://github.com/wrafab/russe/blob/gh-pages/C.jpg)
