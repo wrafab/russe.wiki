@@ -61,10 +61,18 @@ Advanced Arduino
 
 
    PROJECT 3
+
      Step 1
+
+![](https://github.com/wrafab/russe/blob/gh-pages/4a.JPG)
+
      Step 2
-     Step 1
-     Step 2
+
+![](https://github.com/wrafab/russe/blob/gh-pages/4b.JPG)
+
+     Step 3
+
+![](https://github.com/wrafab/russe/blob/gh-pages/4c.JPG)
 
    PROJECT 3
      Step 1
