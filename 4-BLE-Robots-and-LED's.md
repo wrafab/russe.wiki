@@ -4,12 +4,12 @@ Smart Switch
 
 BLE Lock
 
-https://github.com/wrafab/russe/blob/gh-pages/1b.JPG
+![](https://github.com/wrafab/russe/blob/gh-pages/1b.JPG)
 
 Weather Station
 
-https://github.com/wrafab/russe/blob/gh-pages/1w.JPG
+![](https://github.com/wrafab/russe/blob/gh-pages/1w.JPG)
 
 NeoPixel LED
 
-https://github.com/wrafab/russe/blob/gh-pages/1n.JPG
+![](https://github.com/wrafab/russe/blob/gh-pages/1n.JPG)
