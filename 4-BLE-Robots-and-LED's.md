@@ -17,4 +17,5 @@ NeoPixel LED
 Goggles
 
 Necklace
-[Arduino File](https://github.com/wrafab/russe/blob/gh-pages/Libby_Person/Libby_Person.ino)
+
+[Arduino File](https://github.com/wrafab/russe/blob/gh-pages/Libby_Person/anim.h)
